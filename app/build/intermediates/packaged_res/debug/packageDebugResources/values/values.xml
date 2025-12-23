@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="blueLight">#C2DCFF</color>
+    <color name="blue_primary">#2196F3</color>
+    <color name="colorPrimary">#3388F6</color>
+    <color name="colorPrimaryDark">#162B46</color>
+    <color name="colorPrimaryLight">#E8EDF3</color>
+    <color name="text_link">#1976D2</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_super_contrast">#212121</color>
+    <color name="white">#FFFFFFFF</color>
+    <dimen name="spacing_button_bottom">48dp</dimen>
+    <dimen name="spacing_dots_to_button">36dp</dimen>
+    <dimen name="spacing_illustration_to_tagline">66dp</dimen>
+    <dimen name="spacing_logo_to_illustration">76dp</dimen>
+    <dimen name="spacing_tagline_to_dots">114dp</dimen>
+    <dimen name="spacing_title_top">96dp</dimen>
+    <string name="app_name">NoteApp</string>
+    <string name="desc_add">Add</string>
+    <string name="desc_checkList">Open checklist view</string>
+    <string name="desc_checklist">CheckList</string>
+    <string name="desc_dokumen">Dokumen</string>
+    <string name="desc_folder">Folder</string>
+    <string name="desc_foto_profil">Foto profil</string>
+    <string name="desc_icon_file">Icon file</string>
+    <string name="desc_logo_noteapp">Logo NoteApp</string>
+    <string name="desc_pengaturan">Pengaturan</string>
+    <string name="desc_pie_chart">Pie chart</string>
+    <string name="desc_tombol_kembali">Tombol kembali</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_username">User Name</string>
+    <string name="text_available_space">Available Space</string>
+    <string name="text_files_count">25 Files</string>
+    <string name="text_log_in">Log In</string>
+    <string name="text_login">Login</string>
+    <string name="text_lupa_password">Lupa password?</string>
+    <string name="text_personal">Personal</string>
+    <string name="text_register_button">Register</string>
+    <string name="text_register_title">Register</string>
+    <string name="text_size_format">size: 46mb</string>
+    <string name="text_space_used">11.6 Mb of 300 Mb Used</string>
+    <string name="text_syarat_ketentuan">Syarat &amp; Ketentuan</string>
+    <string name="text_syarat_policy">By continuing, you agree to our Terms of Service and Privacy Policy.</string>
+    <string name="text_test">test</string>
+    <string name="text_welcome_default">Welcome, Kucing!</string>
+    <style name="Base.Theme.Latihan2" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        
+        <item name="android:colorBackground">@color/colorPrimaryLight</item>
+        <item name="android:textColorPrimary">@color/colorPrimaryDark</item>
+
+        
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+    </style>
+    <style name="Theme.Latihan2" parent="Base.Theme.Latihan2"/>
+</resources>

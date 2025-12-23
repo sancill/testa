@@ -1,0 +1,206 @@
+[
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_title.png.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\title.png"
+    },
+    {
+        "merged": "com.a2411500011.latihan2.app-debug-36:/layout_activity_welcome.xml.flat",
+        "source": "com.a2411500011.latihan2.app-main-38:/layout/activity_welcome.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_bro.png.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\bro.png"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_gear.png.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\gear.png"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_stepper_dots.png.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\stepper_dots.png"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_card_icon_bg.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\card_icon_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_iconkertas.png.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\iconkertas.png"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_rounded_button_transparent.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\rounded_button_transparent.xml"
+    },
+    {
+        "merged": "com.a2411500011.latihan2.app-debug-36:/drawable_edit_text.xml.flat",
+        "source": "com.a2411500011.latihan2.app-main-38:/drawable/edit_text.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\font_jakartasans_bold.ttf.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\font\\jakartasans_bold.ttf"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_rounded_button.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\rounded_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.a2411500011.latihan2.app-debug-36:/drawable_card_icon_bg.xml.flat",
+        "source": "com.a2411500011.latihan2.app-main-38:/drawable/card_icon_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\font_jakartasans_regular.ttf.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\font\\jakartasans_regular.ttf"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_plus.png.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\plus.png"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\font_plus_jakarta_sans.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\font\\plus_jakarta_sans.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_pie.png.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\pie.png"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "com.a2411500011.latihan2.app-debug-36:/layout_activity_dashboard.xml.flat",
+        "source": "com.a2411500011.latihan2.app-main-38:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\layout_activity_dashboard.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\layout\\activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\font_jakartasans_italic.ttf.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\font\\jakartasans_italic.ttf"
+    },
+    {
+        "merged": "com.a2411500011.latihan2.app-debug-36:/layout_activity_login.xml.flat",
+        "source": "com.a2411500011.latihan2.app-main-38:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.a2411500011.latihan2.app-debug-36:/layout_activity_register.xml.flat",
+        "source": "com.a2411500011.latihan2.app-main-38:/layout/activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_icon_medical.png.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\icon_medical.png"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "com.a2411500011.latihan2.app-debug-36:/drawable_rounded_button_transparent.xml.flat",
+        "source": "com.a2411500011.latihan2.app-main-38:/drawable/rounded_button_transparent.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_button_gradient.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\button_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_edit_text.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\edit_text.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_catprofile.png.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\catprofile.png"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_icon_listcheck.png.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\icon_listcheck.png"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_icon_back.png.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\icon_back.png"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_icon_folder.png.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\icon_folder.png"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.a2411500011.latihan2.app-debug-36:/font_plus_jakarta_sans.xml.flat",
+        "source": "com.a2411500011.latihan2.app-main-38:/font/plus_jakarta_sans.xml"
+    },
+    {
+        "merged": "com.a2411500011.latihan2.app-debug-36:/drawable_button_gradient.xml.flat",
+        "source": "com.a2411500011.latihan2.app-main-38:/drawable/button_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-debug-36:\\layout_activity_welcome.xml.flat",
+        "source": "C:\\Users\\Sandi\\.gradle\\daemon\\8.13\\com.a2411500011.latihan2.app-main-38:\\layout\\activity_welcome.xml"
+    }
+]
